@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+    <head> 
+        <title> Library System</title>
+    </head>
+
+    <body>
+        <h1> Library Management System</h1>
+        <p> Welcome to my Library</p>
+
+        <nav>
+            <a href="#">Home</a> |
+            <a href="#">Add Book</a> |
+            <a href="#">View Book</a>
+        </nav>
+        
+        <main>
+            <section>
+                <h2> About the library </h2>
+                <p> This Website helps to see the list of books in the library</p>
+                <table border ="1">
+                    <tr>
+
+                        <th> Book ID</th>
+                        <th> Title</th>
+                        <th> Author</th>
+                    </tr>
+
+                    <tr>
+                        <td>1</td>
+                        <td>Embedded System</td>
+                        <td> Amrutha</td>
+                    </tr>
+
+                    <tr>
+                        <td>2</td>
+                        <td> Machine Learning</td>
+                        <td>Harsha</td>
+                    </tr>
+
+                    <tr>
+                        <td>3</td>
+                        <td>Atomic Habits</td>
+                        <td> Ananda</td>
+                    </tr>
+                </table>
+            </section>
+
+            <h2>Famouse Books Cover Pages</h2>
+            <img src="Atomic_habits.jpg" alt="Atomic Habits Book Cover" width="200">
+            <img src="Machine_learning.jpg" alt="Machine Learning" width="200">
+            <img src="Embedded_system.jpg" alt="Embedded System" width="200">
+
+            <h2> Add New Book to the Library</h2>
+            <form>
+                <label> Book Title:</label>
+                <input type="text" name="title" required>
+                <br><br>
+
+                <label> Author:</label>
+                <input type="text" name="author" required>
+                <br><br>
+
+                <label> Year:</label>
+                <input number="text" name="year" required>
+                <br><br>
+
+                <label> Category:</label>
+                <select name="category">
+                    <option>Science</option>
+                    <option>Story Book</option>
+                    <option>Technology</option>
+                    <option>Programming</option>
+                </select>
+                <br><br>
+
+                <label>Description:</label>
+                <textarea name="description"></textarea>
+                <br><br>
+
+                <button type="Submit"> Add Book</button>
+            </form>
+        </main>
+
+
+        <footer>
+            <p>@ 2026 My Library</p>
+        </footer>
+    </body>
+</html>
+
+
+
+
+
+
+
+
+
+
